@@ -1,0 +1,129 @@
+body{ 
+    margin: 0;
+    margin-top: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+head{
+    margin: 0;
+}
+
+#head{
+    background-color: rgb(157, 5, 187);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+#back{
+    background-color: rgb(157, 5, 187);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px 20px;
+ }
+ #back h2{
+    margin: 0 0 4px 0 ;
+ }
+ #back p{
+    margin: 0  0 4px 0;
+    font-size: 12px; 
+ }
+ #back img{
+    vertical-align: center;
+    margin-right: 5px;
+ }
+
+.button{
+    background: none;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+ #clicks{
+    gap:20px ;
+    display: flex;
+}
+#About{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#AboutMe{
+display:inline;
+align-items: center;
+justify-content: space-between;
+    
+}
+
+#About img{
+    margin-right: 100px;
+}
+
+#AboutMe h1{
+    font-size: 40px;
+}
+
+#AboutMe p{
+    margin-right: 300px;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    width: 200px;
+    min-height: 150px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 2px 3px 6px #aaa;
+}
+
+.box_recommend{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    width: 400px;
+    min-height: 150px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 2px 3px 8px #aaa;
+}
+
+.skills_container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.title{
+        color:  rgb(139, 4, 139);
+}
+
+#exp{
+display: inline;
+align-items: center;
+padding: 25px;    
+
+}
+
+#submit{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+#submit_button{
+    color: purple;
+    border-color: purple;
+    border: 1px solid;
+    width: 150px;
+    height: 40px;
+    justify-content: center;
+    background-color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
